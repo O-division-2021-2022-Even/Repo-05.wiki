@@ -1,4 +1,4 @@
-|SI.NO|NAME|INFORMATION COLLECTED|MECHANISM INVOLVED|COMPONENTS|LINKS/SITES REFFERED|
+|SI.NO|questions|answers|objectives|constraints|function|
 |-----|-----|--------------------|------------------|---------|-------------------|
 
 
